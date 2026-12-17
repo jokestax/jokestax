@@ -10,16 +10,16 @@ Feel free to explore my work, and don’t hesitate to connect with me. Find me o
 *Pull Requests I've opened or contributed to recently, only public repositories are visible.*
 
 
+* [#452 - fix(kubernetes): only drop a cluster or node pool from state on a 404](https://github.com/civo/terraform-provider-civo/pull/452) on `civo/terraform-provider-civo` - <img src="images/github-draft.png" width="12px" height="12px"> in draft
+* [#630 - fix: exit with the API error instead of panicking when a lookup fails](https://github.com/civo/cli/pull/630) on `civo/cli` - <img src="images/github-merged.png" width="12px" height="12px"> merged
+* [#450 - fix(kubernetes): bump civogo to v0.7.7 so the cluster data source returns the kubeconfig](https://github.com/civo/terraform-provider-civo/pull/450) on `civo/terraform-provider-civo` - <img src="images/github-merged.png" width="12px" height="12px"> merged
+* [#623 - fix(kubernetes): bump civogo to v0.7.7 so kubernetes config gets the kubeconfig again](https://github.com/civo/cli/pull/623) on `civo/cli` - <img src="images/github-merged.png" width="12px" height="12px"> merged
+* [#303 - fix(kubernetes): fetch the matched cluster so FindKubernetesCluster returns its kubeconfig](https://github.com/civo/civogo/pull/303) on `civo/civogo` - <img src="images/github-merged.png" width="12px" height="12px"> merged
+* [#67 - Support raw block volumes (volumeMode: Block)](https://github.com/civo/civo-csi/pull/67) on `civo/civo-csi` - <img src="images/github-open.png" width="12px" height="12px"> open
 * [#102 - Update network issue: Civo API and website restored (2026-11-21 19:18)](https://github.com/civo/status/pull/102) on `civo/status` - <img src="images/github-closed.png" width="12px" height="12px"> closed
 * [#100 - Update network issue: LON1 network restored (2026-11-21 18:39)](https://github.com/civo/status/pull/100) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 * [#99 - Update network issue: NYC1 network restored (2026-11-21 18:12)](https://github.com/civo/status/pull/99) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 * [#98 - Update network issue: FRA1 and MUM1 network restored (2026-11-21 17:50)](https://github.com/civo/status/pull/98) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#55 - fix: read pool labels and taints from the pool endpoint](https://github.com/civo/civo-cloud-controller-manager/pull/55) on `civo/civo-cloud-controller-manager` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#53 - fix: apply pool labels and taints before node initialization](https://github.com/civo/civo-cloud-controller-manager/pull/53) on `civo/civo-cloud-controller-manager` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#89 - LON1: mark degraded storage performance incident resolved](https://github.com/civo/status/pull/89) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#88 - LON1: degraded storage performance (investigating)](https://github.com/civo/status/pull/88) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#87 - Resolve public ingress maintenance (LON1, FRA1, NYC1, MUM1)](https://github.com/civo/status/pull/87) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#86 - Scheduled maintenance: public ingress (LON1, FRA1, NYC1, MUM1) — 5 Nov 06:00–21:30 UTC](https://github.com/civo/status/pull/86) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 
 Overall, my most recent contributions (besides my own repos) have gone to 
 [@civo](https://github.com/civo),
@@ -30,25 +30,15 @@ and [@cilium](https://github.com/cilium).
 *Repositories I've starred recently because they were interesting, cool, or useful.*
 
 
-* [jairoFernandez/litek8s](https://github.com/jairoFernandez/litek8s) from [@jairoFernandez](https://github.com/jairoFernandez) with 24 ⭐️
+* [jairoFernandez/litek8s](https://github.com/jairoFernandez/litek8s) from [@jairoFernandez](https://github.com/jairoFernandez) with 27 ⭐️
 * [w453y/xdp-bfd](https://github.com/w453y/xdp-bfd) from [@w453y](https://github.com/w453y) with 13 ⭐️
 * [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) from [@containers](https://github.com/containers) with 2.3K ⭐️
-* [calfonso/rusternetes](https://github.com/calfonso/rusternetes) from [@calfonso](https://github.com/calfonso) with 811 ⭐️
-* [patrickdappollonio/dux](https://github.com/patrickdappollonio/dux) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 72 ⭐️
+* [calfonso/rusternetes](https://github.com/calfonso/rusternetes) from [@calfonso](https://github.com/calfonso) with 839 ⭐️
+* [patrickdappollonio/dux](https://github.com/patrickdappollonio/dux) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 74 ⭐️
 * [gavinbunney/terraform-provider-kubectl](https://github.com/gavinbunney/terraform-provider-kubectl) from [@gavinbunney](https://github.com/gavinbunney) with 688 ⭐️
-* [arighi/virtme-ng](https://github.com/arighi/virtme-ng) from [@arighi](https://github.com/arighi) with 927 ⭐️
-* [cilium/little-vm-helper](https://github.com/cilium/little-vm-helper) from [@cilium](https://github.com/cilium) with 129 ⭐️
+* [arighi/virtme-ng](https://github.com/arighi/virtme-ng) from [@arighi](https://github.com/arighi) with 947 ⭐️
+* [cilium/little-vm-helper](https://github.com/cilium/little-vm-helper) from [@cilium](https://github.com/cilium) with 130 ⭐️
 * [patrickdappollonio/tgen](https://github.com/patrickdappollonio/tgen) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 17 ⭐️
-* [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) from [@TeamNewPipe](https://github.com/TeamNewPipe) with 40.9K ⭐️
-* [isotope-rs/isotope](https://github.com/isotope-rs/isotope) from [@isotope-rs](https://github.com/isotope-rs) with 83 ⭐️
-* [patrickdappollonio/helm-list-charts](https://github.com/patrickdappollonio/helm-list-charts) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 2 ⭐️
-* [flatcar/mantle](https://github.com/flatcar/mantle) from [@flatcar](https://github.com/flatcar) with 42 ⭐️
-* [civo/civogo](https://github.com/civo/civogo) from [@civo](https://github.com/civo) with 45 ⭐️
-* [juanfont/headscale](https://github.com/juanfont/headscale) from [@juanfont](https://github.com/juanfont) with 46K ⭐️
-* [patrickdappollonio/http-server](https://github.com/patrickdappollonio/http-server) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 101 ⭐️
-* [konstructio/konstruct-ui](https://github.com/konstructio/konstruct-ui) from [@konstructio](https://github.com/konstructio) with 11 ⭐️
-* [mrsimonemms/golang-helpers](https://github.com/mrsimonemms/golang-helpers) from [@mrsimonemms](https://github.com/mrsimonemms) with 2 ⭐️
-* [douglasmakey/admissioncontroller](https://github.com/douglasmakey/admissioncontroller) from [@douglasmakey](https://github.com/douglasmakey) with 29 ⭐️
-* [konstructio/workpool](https://github.com/konstructio/workpool) from [@konstructio](https://github.com/konstructio) with 2 ⭐️
+* [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) from [@TeamNewPipe](https://github.com/TeamNewPipe) with 41.5K ⭐️
 
-<sup><sub>Last updated: November 23, 2026 at 14:55:01 EST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 17, 2026 at 10:38:06 IST. The content here updates twice daily or when manually triggered.</sup></sub>
