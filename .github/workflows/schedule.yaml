@@ -9,14 +9,20 @@ permissions:
   contents: write
 
 env:
-  VERSION: "0.1.7"
+  VERSION: "0.1.24"
+  GITHUB_USERNAME: "jokestax"
+  TEMPLATE_FILE: "template.md.gotmpl"
+  MAX_PULL_REQUESTS: "10"
+  MAX_STARRED_REPOS: "10"
+  # The template has no blog section; without this the tool fetches the
+  # default feed (the tool author's blog) on every run.
+  DISABLE_RSS: "true"
 
 jobs:
   update-readme:
     name: "Update README"
     runs-on: ubuntu-latest
     steps:
-
       - name: "Checkout repository"
         uses: actions/checkout@v4
 
@@ -30,7 +36,7 @@ jobs:
       - name: Configure timezone
         uses: zcong1993/setup-timezone@master
         with:
-          timezone: "America/New_York"
+          timezone: "Asia/Kolkata"
 
       - name: Update README with latest information
         run: |
@@ -41,5 +47,5 @@ jobs:
           git commit -m "[ci skip] Updating README with latest information" || echo "No changes to commit"
           git push || echo "No changes to push"
         env:
-          GITHUB_TOKEN: ${{ secrets.TOKEN }}
-          GITHUB_USERNAME: "jokestax"
+          # The built-in token never expires and lifts the API rate limit.
+          GITHUB_TOKEN: ${{ github.token }}
