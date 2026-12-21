@@ -22,9 +22,9 @@ Feel free to explore my work, and don’t hesitate to connect with me. Find me o
 * [#98 - Update network issue: FRA1 and MUM1 network restored (2026-11-21 17:50)](https://github.com/civo/status/pull/98) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 
 Overall, my most recent contributions (besides my own repos) have gone to 
-[@konstructio](https://github.com/konstructio),
-[@cilium](https://github.com/cilium)
-and [@civo](https://github.com/civo).
+[@civo](https://github.com/civo),
+[@konstructio](https://github.com/konstructio)
+and [@cilium](https://github.com/cilium).
 ### ⭐ New third-party projects I'm keeping an eye on
 
 *Repositories I've starred recently because they were interesting, cool, or useful.*
@@ -41,4 +41,4 @@ and [@civo](https://github.com/civo).
 * [patrickdappollonio/tgen](https://github.com/patrickdappollonio/tgen) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 17 ⭐️
 * [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) from [@TeamNewPipe](https://github.com/TeamNewPipe) with 41.5K ⭐️
 
-<sup><sub>Last updated: December 21, 2026 at 04:38:26 IST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 21, 2026 at 09:58:26 IST. The content here updates twice daily or when manually triggered.</sup></sub>
