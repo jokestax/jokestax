@@ -10,6 +10,7 @@ Feel free to explore my work, and don’t hesitate to connect with me. Find me o
 *Pull Requests I've opened or contributed to recently, only public repositories are visible.*
 
 
+* [#133 - chore(templates): pin Argo CD manifests to v3.5.5 and provider-terraform to v0.0.1-rc.21](https://github.com/konstructio/konstruct-templates/pull/133) on `konstructio/konstruct-templates` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 * [#452 - fix(kubernetes): only drop a cluster or node pool from state on a 404](https://github.com/civo/terraform-provider-civo/pull/452) on `civo/terraform-provider-civo` - <img src="images/github-draft.png" width="12px" height="12px"> in draft
 * [#630 - fix: exit with the API error instead of panicking when a lookup fails](https://github.com/civo/cli/pull/630) on `civo/cli` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 * [#450 - fix(kubernetes): bump civogo to v0.7.7 so the cluster data source returns the kubeconfig](https://github.com/civo/terraform-provider-civo/pull/450) on `civo/terraform-provider-civo` - <img src="images/github-merged.png" width="12px" height="12px"> merged
@@ -19,11 +20,10 @@ Feel free to explore my work, and don’t hesitate to connect with me. Find me o
 * [#102 - Update network issue: Civo API and website restored (2026-11-21 19:18)](https://github.com/civo/status/pull/102) on `civo/status` - <img src="images/github-closed.png" width="12px" height="12px"> closed
 * [#100 - Update network issue: LON1 network restored (2026-11-21 18:39)](https://github.com/civo/status/pull/100) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 * [#99 - Update network issue: NYC1 network restored (2026-11-21 18:12)](https://github.com/civo/status/pull/99) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
-* [#98 - Update network issue: FRA1 and MUM1 network restored (2026-11-21 17:50)](https://github.com/civo/status/pull/98) on `civo/status` - <img src="images/github-merged.png" width="12px" height="12px"> merged
 
 Overall, my most recent contributions (besides my own repos) have gone to 
-[@civo](https://github.com/civo),
-[@konstructio](https://github.com/konstructio)
+[@konstructio](https://github.com/konstructio),
+[@civo](https://github.com/civo)
 and [@cilium](https://github.com/cilium).
 ### ⭐ New third-party projects I'm keeping an eye on
 
@@ -41,4 +41,4 @@ and [@cilium](https://github.com/cilium).
 * [patrickdappollonio/tgen](https://github.com/patrickdappollonio/tgen) from [@patrickdappollonio](https://github.com/patrickdappollonio) with 17 ⭐️
 * [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) from [@TeamNewPipe](https://github.com/TeamNewPipe) with 41.6K ⭐️
 
-<sup><sub>Last updated: December 23, 2026 at 16:43:56 IST. The content here updates twice daily or when manually triggered.</sup></sub>
+<sup><sub>Last updated: December 24, 2026 at 00:15:35 IST. The content here updates twice daily or when manually triggered.</sup></sub>
